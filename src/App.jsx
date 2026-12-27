@@ -24,13 +24,13 @@ function App() {
         <Nav />
         <Routes>
           <Route path='/' element={<Hero dark={dark} setDark={setDark} />} />
-          <Route path='/about' element={<About />} />
-          <Route path='/experience' element={<Experience />} />
-          <Route path='/projects' element={<Projects />} />
-          <Route path='/contact' element={<Contacts />} />
+          <Route path='/about' element={<About dark={dark} />} />
+          <Route path='/experience' element={<Experience dark={dark} />} />
+          <Route path='/projects' element={<Projects dark={dark} />} />
+          <Route path='/contact' element={<Contacts dark={dark} />} />
         </Routes>
 
-        <Footer />
+        <Footer dark={dark} />
 
       </div>
 

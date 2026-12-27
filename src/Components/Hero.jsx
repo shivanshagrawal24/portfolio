@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 
 const Hero = ({dark}) => {
     return (
-        <div className='flex flex-col md:flex-row gap-6 justify-center items-center md:gap-6 h-full md:h-120 '>
+        <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col md:flex-row gap-6 justify-center items-center md:gap-6 h-full md:h-120 `}>
             <div className='flex justify-center items-center rounded-full overflow-hidden w-80 h-80'>
                 <img className='w-full h-full object-cover' src="https://media.licdn.com/dms/image/v2/D4D35AQFxFOGfzvjHqQ/profile-framedphoto-shrink_800_800/profile-framedphoto-shrink_800_800/0/1677856118994?e=1798545600&v=beta&t=ip9XHB82OEaeFjguq2KNJxWwED00_YNMxgBkQtMXYzA" alt="Hi" />
             </div>

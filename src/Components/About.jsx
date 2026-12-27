@@ -1,10 +1,10 @@
 import React from 'react'
 import pic from '/src/assets/Pic.png'
 
-const About = () => {
+const About = ({dark}) => {
     return (
         <>
-            <div >
+            <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'}`}>
                 <div className='flex flex-col justify-center items-center'>
                     <p>Get to know more</p>
                     <h1 className='text-5xl font-extrabold'>About Me</h1>
