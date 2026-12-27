@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom';
 
-const Nav = () => {
+const Nav = ({dark}) => {
     const [hamburger, setHamburger] = useState(false)
   
     return (
-        <div className=' m-3 md:m-5 rounded-3xl md:rounded-full flex flex-col md:flex-row justify-between md:items-center px-6 md:px-30 py-4 md:py-8'>          
+        <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} m-3 md:m-5 rounded-3xl md:rounded-full flex flex-col md:flex-row justify-between md:items-center px-6 md:px-30 py-4 md:py-8`}>          
             <div className='flex justify-between items-center '>
                 <Link className='text-2xl font-medium' to='/'>Shivansh</Link>
                 <button onClick={() => setHamburger(!hamburger)} className="md:hidden p-2 space-y-1.5">

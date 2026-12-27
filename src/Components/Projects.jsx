@@ -1,9 +1,9 @@
 import React from 'react'
 
-const Projects = () => {
+const Projects = ({dark}) => {
   return (
     <>
-      <div>
+      <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'}`}>
         <div className='flex flex-col  justify-center items-center'>
           <p>Browse My Recent</p>
           <h1 className='text-5xl font-extrabold'>Projects</h1>

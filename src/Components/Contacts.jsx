@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-const Contacts = () => {
+const Contacts = ({dark}) => {
 
     const [message, setMessage] = useState("")
     const [submitted, setSubmitted] = useState(false)
@@ -27,7 +27,7 @@ const Contacts = () => {
 
     return (
         <>
-            <div className='flex flex-col h-full justify-center items-center'>
+            <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'}flex flex-col h-full justify-center items-center`}>
 
                 <p className='text-lg'>Get In Touch</p>
                 <h1 className='text-5xl font-extrabold mb-5'>Contact Me</h1>

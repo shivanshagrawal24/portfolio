@@ -1,10 +1,10 @@
 import React from 'react'
 
-const Experience = () => {
+const Experience = ({dark}) => {
     return (
         <>
             <div>
-                <div className='flex flex-col justify-center items-center'>
+                <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col justify-center items-center`}>
                     <p>Explore My</p>
                     <h1 className='text-5xl font-extrabold'>Experience</h1>
                 </div>
