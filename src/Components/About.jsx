@@ -1,5 +1,5 @@
 import React from 'react'
-import pic from '/src/assets/pic.png'
+import pic from '/src/assets/Pic.png'
 
 const About = () => {
     return (
