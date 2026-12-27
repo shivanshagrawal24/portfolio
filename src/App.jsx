@@ -21,7 +21,7 @@ function App() {
         <div className='flex justify-end pt-2 pr-5 items-end'>
           <button onClick={() => setDark(!dark)} className={`${dark ? 'bg-zinc-100 text-black': 'bg-black text-white'} w-15 h-15 border rounded-2xl`} type='checkbox' >{dark? 'Light Mode':'Dark Mode'}</button>
         </div>
-        <Nav />
+        <Nav dark={dark} />
         <Routes>
           <Route path='/' element={<Hero dark={dark} setDark={setDark} />} />
           <Route path='/about' element={<About dark={dark} />} />
