@@ -1,0 +1,41 @@
+import { useState } from 'react'
+
+import './App.css'
+import Nav from './Components/Nav'
+import Hero from './Components/Hero'
+import { Route, Routes } from 'react-router-dom'
+import About from './Components/About'
+import Experience from './Components/Experience'
+import Projects from './Components/Projects'
+import Contacts from './Components/Contacts'
+import Footer from './Components/Footer'
+
+
+function App() {
+  const [dark, setDark] = useState(false)
+
+
+  return (
+    <>
+      <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col w-screen h-screen`}>
+        <div className='flex justify-end pt-2 pr-5 items-end'>
+          <button onClick={() => setDark(!dark)} className={`${dark ? 'bg-zinc-100 text-black': 'bg-black text-white'} w-15 h-15 border rounded-2xl`} type='checkbox' >{dark? 'Light Mode':'Dark Mode'}</button>
+        </div>
+        <Nav />
+        <Routes>
+          <Route path='/' element={<Hero dark={dark} setDark={setDark} />} />
+          <Route path='/about' element={<About />} />
+          <Route path='/experience' element={<Experience />} />
+          <Route path='/projects' element={<Projects />} />
+          <Route path='/contact' element={<Contacts />} />
+        </Routes>
+
+        <Footer />
+
+      </div>
+
+    </>
+  )
+}
+
+export default App
