@@ -30,6 +30,11 @@ function App() {
           <Route path='/projects' element={<Projects dark={dark} />} />
           <Route path='/contact' element={<Contacts dark={dark} />} />
         </Routes>
+        {/* <Hero dark={dark}/>
+        <About dark={dark}/>
+        <Experience dark={dark}/>
+        <Projects dark={dark}/>
+        <Contacts dark={dark}/> */}
 
         <Footer dark={dark} />
 
