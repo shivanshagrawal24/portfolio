@@ -3,13 +3,13 @@ import React from 'react'
 const Experience = ({dark}) => {
     return (
         <>
-            <div>
-                <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col justify-center items-center`}>
+            <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'}`}>
+                <div className={` flex flex-col justify-center items-center w-85 h-40 md:w-full md:h-full`}>
                     <p>Explore My</p>
                     <h1 className='text-5xl font-extrabold'>Experience</h1>
                 </div>
                 <div className='mt-5 flex justify-center items-center'>
-                    <div className='w-80 md:w-220 h-100 md:m-2 border-2 text-center rounded-4xl mt-0 md:mt-5 py-5'>
+                    <div className='w-80 md:w-220 m-0 md:m-2 border-2 text-center rounded-4xl mt-0 md:mt-5 py-5'>
                         <h1 className='text-2xl font-extrabold '>Frontend Development</h1>
                         <div className='flex flex-row justify-center items-center'>
                             <div className='w-30 pl-10 md:pl-0 md:w-80 h-100 flex flex-col justify-center items-center

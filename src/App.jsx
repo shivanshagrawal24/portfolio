@@ -9,6 +9,7 @@ import Experience from './Components/Experience'
 import Projects from './Components/Projects'
 import Contacts from './Components/Contacts'
 import Footer from './Components/Footer'
+import { Analytics } from "@vercel/analytics/react"
 
 
 function App() {
@@ -17,9 +18,9 @@ function App() {
 
   return (
     <>
-      <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col w-screen h-screen`}>
+      <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col w-full min-h-screen`}>
         <div className='flex justify-end pt-2 pr-5 items-end'>
-          <button onClick={() => setDark(!dark)} className={`${dark ? 'bg-zinc-100 text-black': 'bg-black text-white'} w-15 h-15 border rounded-2xl`} type='checkbox' >{dark? 'Light Mode':'Dark Mode'}</button>
+          <button onClick={() => setDark(!dark)} className={`${dark ? 'bg-zinc-100 text-black' : 'bg-black text-white'} w-15 h-15 border rounded-2xl`} type='checkbox' >{dark ? 'Light Mode' : 'Dark Mode'}</button>
         </div>
         <Nav dark={dark} />
         <Routes>
@@ -33,7 +34,7 @@ function App() {
         <Footer dark={dark} />
 
       </div>
-
+      <Analytics />
     </>
   )
 }
