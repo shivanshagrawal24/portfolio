@@ -2,12 +2,13 @@ import React from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faHouse } from '@fortawesome/free-solid-svg-icons';
 import { Link } from 'react-router-dom';
+import Hero_banner from '/src/assets/Hero_banner.png'
 
 const Hero = ({dark}) => {
     return (
         <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col md:flex-row gap-6 justify-center items-center md:gap-6 h-full md:h-120 `}>
             <div className='flex justify-center items-center rounded-full overflow-hidden w-80 h-80'>
-                <img className='w-full h-full object-cover' src="https://media.licdn.com/dms/image/v2/D4D35AQFxFOGfzvjHqQ/profile-framedphoto-shrink_800_800/profile-framedphoto-shrink_800_800/0/1677856118994?e=1798545600&v=beta&t=ip9XHB82OEaeFjguq2KNJxWwED00_YNMxgBkQtMXYzA" alt="Hi" />
+                <img className='w-full h-full object-cover' src={Hero_banner} alt="Hi" />
             </div>
             <div className='flex flex-col justify-center items-center '>
                 <p className=' md:leading-10'>Hello,I'm</p>
