@@ -4,7 +4,7 @@ import { faHouse } from '@fortawesome/free-solid-svg-icons';
 import { Link } from 'react-router-dom';
 import Hero_banner from '/src/assets/Hero_banner.png'
 
-const Hero = ({dark}) => {
+const Hero = ({ dark }) => {
     return (
         <div className={`${dark ? 'bg-black text-white' : 'bg-zinc-100 text-black'} flex flex-col md:flex-row gap-6 justify-center items-center md:gap-6 h-full md:h-120 `}>
             <div className='flex justify-center items-center rounded-full overflow-hidden w-80 h-80'>
@@ -15,8 +15,16 @@ const Hero = ({dark}) => {
                 <h3 className='text-3xl font-extrabold leading-10'>Shivansh Agrawal</h3>
                 <p className='text-2xl mb-3 leading-10'>Frontend Developer</p>
                 <div className=' flex gap-3'>
-                    <button className={` cursor-pointer rounded-3xl ${dark ? 'bg-gray-700 hover:bg-zinc-100 hover:text-black ' : 'bg-zinc-10 hover:bg-gray-700 hover:text-white'} border-2 p-3 leading-4`}>Download CV</button>
-                    <button className='hover:bg-zinc-100 hover:text-black border-2 cursor-pointer rounded-3xl bg-gray-700 text-white p-3 leading-4'>Contact Info</button>
+                    <a
+                        href='/Resumeshiv.pdf'
+                        download='Resumeshiv.pdf'
+                        className={`cursor-pointer rounded-3xl border-2 p-3 leading-4 ${dark
+                            ? 'bg-gray-700 text-white hover:bg-zinc-100 hover:text-black'
+                            : 'bg-zinc-100 text-black hover:bg-gray-700 hover:text-white'}`}
+                    >
+                        Download CV
+                    </a>
+                    <button className='hover:bg-zinc-100 hover:text-black border-2 cursor-pointer rounded-3xl bg-gray-700 text-white p-3 leading-4 active:scale-95'>Contact Info</button>
 
                 </div>
                 <div className='flex justify-center gap-5 w-full mt-2'>
